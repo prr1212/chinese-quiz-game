@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<link rel="icon" type="image/png" href="Chinese_Game_Favicon.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chinese Flashcards Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Chinese Flashcards Game</h1>
+	<div class = "high-score">
+		High Score: <span id="high-score">0</span>
+	</div>
+        <div class="score">
+            <p>Score: <span id="score">0</span></p>
+        </div>
+	<div id="timer">02:00</div>
+        <div class="question">
+            <p id="chinese-word"></p>
+        </div>
+        <div class="options">
+            <button class="option" id="option1"></button>
+            <button class="option" id="option2"></button>
+            <button class="option" id="option3"></button>
+            <button class="option" id="option4"></button>
+        </div>
+	<div class="start-btn">
+		<button id="start-btn">Start Game</button>
+	</div>
+	<div id="high-score-feedback" style="color: blue; font-wieght: bold; margin-top: 10px;"></div>
+        <!-- Added feedback section here -->
+        <div id="feedback" class="feedback"></div>
+    </div>
+    <script src="game.js" defer></script>
+</body>
+</html>
